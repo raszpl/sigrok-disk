@@ -101,7 +101,7 @@ sigrok-cli.exe -P mfm  --show
 **Default**: `5000000` **Values**: `125000`, `150000`, `250000`, `300000`, `500000`, `5000000`, `7500000`, `10000000`
 
 `format` Encoding schemes available. 'custom' lets you build own decoder interactively in the GUI fully controlling its behavior.  
-**Default**: `MFM` **Values**: `FM`, `MFM`, `RLL_Seagate`, `RLL_Adaptec`, `RLL_Adaptec4070`, `RLL_WD`, `RLL_OMTI`, `RLL_DTC7287_unknown`, `RQDX3_badbloks`, `custom
+**Default**: `MFM` **Values**: `FM`, `MFM`, `RLL_Seagate`, `RLL_Adaptec`, `RLL_Adaptec4070`, `RLL_WD`, `RLL_OMTI`, `RLL_DTC7287_unknown`, `RQDX3_badbloks`, `custom`
 
 `header_format` Header payload length in bytes.  
 **Default**: `4` **Values**: `3`, `4`, `Seagate`, `OMTI`, `Adaptec`, `Adaptec4070`, `RLL_DTC7287_unknown`
